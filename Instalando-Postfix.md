@@ -1,23 +1,16 @@
-1ª defina um nome pro host dns
+**1ª** defina um nome pro host dns
 
 `-sudo hostnamectl set-hostname mail.willianalmeida.com`
 
-2ª como ja instalamos o apache2, mariadb, php e configuramos esses serviços, o proximo passo é instalar o postfix. Mas se Você não instalou esses serviços, será necessario instala-los.
+**2ª** como ja instalamos o apache2, mariadb, php e configuramos esses serviços, o proximo passo é instalar o postfix. Mas se Você não instalou esses serviços, será necessario instala-los.
 
 Use o comando `-sudo apt-get install postfix` para começar a instalação do `postfix`, nas seguintes telas de configuração selecione `Site Internet`.
 
 ![ConfigPostfix](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/postfix/postfixconfig.png?raw=true)
 
 
+Digite o nome do hostname que você escolheu.
 
-3ª para verificar se o servidor de email está funcionando na porta 25 tente-se conectar usando o seguinte comando (utilize o comando em outra maquina que nao seja o proprio servido) o seu terminal ficara mais ou menos igual o codigo abaixo.
+![ConfigPostfix](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/postfix/config.png?raw=true)
 
-`user@anonymos:~$ telnet 18.230.22.134 25`
-
-`Trying 18.230.22.134...`
-
-`Connected to 18.230.22.134.`
-
-`Escape character is '^]'.`
-
-`220 mail.willianalmeida.com ESMTP Postfix (Ubuntu)`
+**3ª** para verificar se o servidor de email está funcionando na porta 25 tente-se conectar usando o seguinte comando `telnet <ipDoServidor>`(utilize o comando em outra maquina que nao seja o proprio servido) o seu terminal ficara mais ou menos igual o imagem abaixo.
