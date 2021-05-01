@@ -11,6 +11,6 @@ Professor  Paulo Henrique Sousa Barbosa (https://github.com/agenteph)
  
 Links da atividade:
 
-1. INSTALAÇÃO DO POSTFIX
+1. [https://github.com/willians3pk/Atividade-AV1/wiki/Instalando-Postfix](Instalando Posfix)
 2. INSTALAÇÃO DO DOCOVET
 3. INSTALAÇÃO ROUNDCUBE
