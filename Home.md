@@ -1,9 +1,13 @@
 FACIMP - Faculdade de Imperatriz
-Núcleo de Tecnologia (link git)
-Disciplina: Tal de Tal
-Professor  Paulo Henrique Sousa Barbosa (link git)
+
+Núcleo de Tecnologia (https://github.com/NT-Facimp)
+
+Disciplina: LABORATÓRIO DE REDES - CODIGO LIVRE - WYF0740
+
+Professor  Paulo Henrique Sousa Barbosa (https://github.com/agenteph)
+
  
-Documentação (sumário):
+# Documentação (sumário):
  
 Links da atividade:
 
