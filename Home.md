@@ -7,7 +7,7 @@ Disciplina: LABORATÓRIO DE REDES - CODIGO LIVRE - WYF0740
 Professor  Paulo Henrique Sousa Barbosa (https://github.com/agenteph)
 
  
-# Documentação (sumário):
+# Documentação:
  
 Links da atividade:
 
