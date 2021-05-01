@@ -8,8 +8,6 @@
 
 3ª para verificar se o servidor de email está funcionando na porta 25 tente-se conectar usando o seguinte comando (utilize o comando em outra maquina que nao seja o proprio servido) o seu terminal ficara mais ou menos igual o codigo abaixo.
 
-![imagem 1](https://github.com/willians3pk/Atividade-AV1/blob/main/Captura%20de%20tela%20de%202021-04-30%2019-49-03.png?raw=true)
-
 `user@anonymos:~$ telnet 18.230.22.134 25`
 
 `Trying 18.230.22.134...`
