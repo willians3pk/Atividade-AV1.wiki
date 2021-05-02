@@ -27,3 +27,8 @@
 `$ sudo chmod 755 -R /var/www/html/roundcubemail/`
 
 ![permissoesPasta](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Captura%20de%20tela%20de%202021-05-01%2000-10-49.png?raw=true)
+
+**5ª** Feito esses passos, será necessário criarmos nosso banco de dados e um usuário pra administrar o banco.
+
+`CREATE DATABASE roundcube DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;`
+
