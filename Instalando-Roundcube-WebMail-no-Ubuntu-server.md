@@ -44,8 +44,7 @@
 
 `GRANT ALL PRIVILEGES ON roundcube.* TO roundcube@localhost;`
 
-![previlegiosusuario](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/permissoesproBancoRoundcube.png?raw=true)
-
+![previlegiosusuario](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Captura%20de%20tela%20de%202021-05-01%2000-17-37.png?raw=true)
 
 
 **8ª** 
