@@ -69,3 +69,7 @@ Adicione as seguintes configurações nele.
 **11ª** Agora você pode acessar o webmail em `https://seuDominio/roundcubemail/installer/.` no meu caso utilizei o endereço ip do servidor.
 
 ![installando roudcube](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/insttalando%20roudcube.png?raw=true)
+
+**12ª** Vá para as configurações do banco de dados e adicione os detalhes do banco de dados que configuramos.
+
+
