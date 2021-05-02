@@ -5,12 +5,17 @@
 
 ![baixarRoundcube](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/baixar%20roundcube.png?raw=true)
 
-**2ª** depois de baixado extrair o arquivo compactado em `.tar`.
+**2ª** depois de baixado extrair o arquivo compactado em `.tar` usando os seguintes comandos.
 
 `$ tar -xvf roundcubemail-1.4.8.tar.gz`
 
+![extrairRoundcube](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/extrairroundcube.png?raw=true)
 
 
-$ sudo mv roundcubemail-1.4.8 /var/www/html/roundcubemail
+**3ª** Move a pasta que foi extraida para o caminho `/var/www/html/`
+
+`$ sudo mv roundcubemail-1.4.8 /var/www/html/roundcubemail`
+
+
 $ sudo chown -R www-data:www-data /var/www/html/roundcubemail/
 $ sudo chmod 755 -R /var/www/html/roundcubemail/
