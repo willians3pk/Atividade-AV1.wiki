@@ -16,6 +16,10 @@
 
 `$ sudo mv roundcubemail-1.4.8 /var/www/html/roundcubemail`
 
+![movePasta](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/moverPastaRoudcube.png?raw=true)
 
-$ sudo chown -R www-data:www-data /var/www/html/roundcubemail/
-$ sudo chmod 755 -R /var/www/html/roundcubemail/
+**4ª** De as seguintes permissoes a pasta.
+
+`$ sudo chown -R www-data:www-data /var/www/html/roundcubemail/`
+
+`$ sudo chmod 755 -R /var/www/html/roundcubemail/`
