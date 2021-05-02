@@ -56,24 +56,10 @@
 
 Adicione as seguintes configurações nele.
 
-`<VirtualHost *:80>`
-  `ServerName willianalmeida.com`
-  `DocumentRoot /var/www/html/roundcubemail/`
+![configuração](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/roundconf.png?raw=true)
 
-  `ErrorLog ${APACHE_LOG_DIR}/roundcube_error.log`
-  `CustomLog ${APACHE_LOG_DIR}/roundcube_access.log combined`
+**10ª** habilite o host virtual e restart o apache;
 
-  `<Directory />`
-    `Options FollowSymLinks`
-    `AllowOverride All`
-  `</Directory>`
+`$ sudo a2ensite roundcube.conf`
 
-  `<Directory /var/www/html/roundcubemail/>`
-    `Options FollowSymLinks MultiViews`
-    `AllowOverride All`
-    `Order allow,deny`
-    `allow from all`
-  `</Directory>`
-
-`</VirtualHost>`
-
+`$ sudo systemctl reload apache2`
