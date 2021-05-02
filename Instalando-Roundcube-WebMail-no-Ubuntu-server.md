@@ -72,7 +72,7 @@ Adicione as seguintes configurações nele.
 
 **12ª** faça uma pesquisa `apt-cache search php-ldap` e instale o `php-ldap`.
 
-
+![searchLDAP](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/searchldap.png?raw=true)
 
 
 
