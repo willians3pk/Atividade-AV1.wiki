@@ -66,9 +66,15 @@ Adicione as seguintes configurações nele.
 
 `$ sudo systemctl reload apache2`
 
-**11ª** Agora você pode acessar o webmail em `https://seuDominio/roundcubemail/installer/.` no meu caso utilizei o endereço ip do servidor.
+**11ª** Agora você pode acessar o webmail em `https://seuDominio/roundcubemail/installer/.` no meu caso utilizei o endereço ip do servidor. Note que ficou faltando algumas coisa pra ser instalado como o `php-ldap` e o `php-imageagick`
 
 ![installando roudcube](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/insttalando%20roudcube.png?raw=true)
+
+**12ª** faça uma pesquisa `apt-cache search php-ldap` e instale o `php-ldap`.
+
+
+
+
 
 **12ª** Vá para as configurações do banco de dados e adicione os detalhes do banco de dados que configuramos.
 
