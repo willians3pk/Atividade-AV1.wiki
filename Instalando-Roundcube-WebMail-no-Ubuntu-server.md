@@ -25,3 +25,5 @@
 ![permissoesPasta](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/mudarPermissoesRoudcube.png?raw=true)
 
 `$ sudo chmod 755 -R /var/www/html/roundcubemail/`
+
+![permissoesPasta](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Captura%20de%20tela%20de%202021-05-01%2000-10-49.png?raw=true)
