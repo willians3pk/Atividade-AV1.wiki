@@ -47,4 +47,7 @@
 ![previlegiosusuario](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Captura%20de%20tela%20de%202021-05-01%2000-17-37.png?raw=true)
 
 
-**8ª** 
+**8ª** Importe as tabelas para o banco de dados que acabamos de criar
+
+`$ sudo mysql roundcube < /var/www/html/roundcubemail/SQL/mysql.initial.sql`
+
