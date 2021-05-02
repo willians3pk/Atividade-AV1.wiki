@@ -1,4 +1,4 @@
-**1ª** Pronto agora que sabemos que nosso servidor de e-mail está funcionando iremos baixar o dovecot
+**1ª** Para baixar o dovecot use os seguintes comandos
 
 `-sudo apt-get install dovecot-imapd dovecot-pop3d`
 
