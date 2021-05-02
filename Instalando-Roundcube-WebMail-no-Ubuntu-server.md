@@ -32,3 +32,9 @@
 
 `CREATE DATABASE roundcube DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;`
 
+![createDatabase](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/createdatabase.png?raw=true)
+
+**6ª** crie o usuario e uma senha
+
+`CREATE USER roundcube@localhost IDENTIFIED BY 'senha';`
+
