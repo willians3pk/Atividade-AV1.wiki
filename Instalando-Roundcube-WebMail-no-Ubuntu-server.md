@@ -22,6 +22,6 @@
 
 `$ sudo chown -R www-data:www-data /var/www/html/roundcubemail/`
 
-
+![permissoesPasta](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/mudarPermissoesRoudcube.png?raw=true)
 
 `$ sudo chmod 755 -R /var/www/html/roundcubemail/`
