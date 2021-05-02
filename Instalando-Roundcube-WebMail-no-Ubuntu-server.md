@@ -42,6 +42,6 @@
 
 **7ª** De previlegios ao usuario do banco de dados roundcube.
 
-`GRANT ALL PRIVILEGES ON roundcube.* TO roundcubeuser@localhost;`
+`GRANT ALL PRIVILEGES ON roundcube.* TO roundcube@localhost;`
 
-
+![previlegiosusuario](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/permissoesproBancoRoundcube.png?raw=true)
