@@ -62,4 +62,6 @@ Adicione as seguintes configurações nele.
 
 `$ sudo a2ensite roundcube.conf`
 
+![habilitar](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/habilitar%20roundcube.png?raw=true)
+
 `$ sudo systemctl reload apache2`
