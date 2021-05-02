@@ -46,8 +46,34 @@
 
 ![previlegiosusuario](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Captura%20de%20tela%20de%202021-05-01%2000-17-37.png?raw=true)
 
-
 **8ª** Importe as tabelas para o banco de dados que acabamos de criar
 
 `$ sudo mysql roundcube < /var/www/html/roundcubemail/SQL/mysql.initial.sql`
+
+**9ª** Agora vamos criar um host virtual apache para o WebMail Roundcube
+
+`$ sudo nano /etc/apache2/sites-available/roundcube.conf`
+
+Adicione as seguintes configurações nele.
+
+`<VirtualHost *:80>`
+  `ServerName willianalmeida.com`
+  `DocumentRoot /var/www/html/roundcubemail/`
+
+  `ErrorLog ${APACHE_LOG_DIR}/roundcube_error.log`
+  `CustomLog ${APACHE_LOG_DIR}/roundcube_access.log combined`
+
+  `<Directory />`
+    `Options FollowSymLinks`
+    `AllowOverride All`
+  `</Directory>`
+
+  `<Directory /var/www/html/roundcubemail/>`
+    `Options FollowSymLinks MultiViews`
+    `AllowOverride All`
+    `Order allow,deny`
+    `allow from all`
+  `</Directory>`
+
+`</VirtualHost>`
 
