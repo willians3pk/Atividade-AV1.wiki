@@ -39,3 +39,9 @@
 `CREATE USER roundcube@localhost IDENTIFIED BY 'senha';`
 
 ![usuariosenha](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/criando%20user%20senha.png?raw=true)
+
+**7ª** De previlegios ao usuario do banco de dados roundcube.
+
+`GRANT ALL PRIVILEGES ON roundcube.* TO roundcubeuser@localhost;`
+
+
