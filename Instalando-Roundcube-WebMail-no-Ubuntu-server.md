@@ -78,8 +78,12 @@ Adicione as seguintes configurações nele.
 
 ![installando php-ldap](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/install-LDAP.png?raw=true)
 
-Em seguida restarta o apache `systemctl restart apache2.service`
+Em seguida restarta o apache `systemctl restart apache2.service` e Atualize a pagina do Roundcube, você irá notar que o `LDAP` ficou OK.
 
-**12ª** Vá para as configurações do banco de dados e adicione os detalhes do banco de dados que configuramos.
+
+![LDAP OK](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/LDAP%20instalado.png?raw=true)
+
+
+**13ª** 
 
 
