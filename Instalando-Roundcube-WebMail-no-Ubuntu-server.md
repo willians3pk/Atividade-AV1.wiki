@@ -100,6 +100,10 @@ Em seguida restarta o apache `systemctl restart apache2.service` e Atualize a pa
 
 ![atualizando](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/atualizando%20pear.php.net.png?raw=true)
 
-**16ª** Pronto!! com o pear atualizado continue a instalação do `sudo pear install NET_IDNA2-0.2.0`.
+**16ª** Pronto!! com o pear atualizado continue a instalação do `sudo pear install NET_IDNA2-0.2.0` e restarta o apache `systemctl restart apache2.service`
 
 ![install](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/install%20Net_IDNA.png?raw=true)
+
+**17ª** atualiza a pagina e veja que o `NOT OK` do `NET_IDNA2` agora está OK.
+
+![NET_IDAN2](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/notokokok.png?raw=true)
