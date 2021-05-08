@@ -92,6 +92,8 @@ Em seguida restarta o apache `systemctl restart apache2.service` e Atualize a pa
 
 ![NET_IDAN2](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/Net_IDNA2.png?raw=true)
 
+-------------------------------------------------------------------------------------------------------------------------------------------
+
 ![install falie](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/failed%20download.png?raw=true)
 
 **15ª** Se por acaso aparece uma menssagem de failed na instalação, pode ser que o seu `pear` esteja desatualizado, então digite o seguinte comando no terminal `sudo pear channel-update pear.php.net`.
@@ -100,3 +102,4 @@ Em seguida restarta o apache `systemctl restart apache2.service` e Atualize a pa
 
 **16ª** Pronto!! com o pear atualizado continue a instalação do `sudo pear install NET_IDNA2-0.2.0`.
 
+![install](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/install%20Net_IDNA.png?raw=true)
