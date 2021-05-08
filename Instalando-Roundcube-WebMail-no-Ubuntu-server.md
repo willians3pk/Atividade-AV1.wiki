@@ -83,7 +83,11 @@ Em seguida restarta o apache `systemctl restart apache2.service` e Atualize a pa
 
 ![LDAP OK](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/LDAP%20instalado.png?raw=true)
 
+**13ª** No final da pagina ainda está faltando Net_IDNA2, note que ele está `NOT OK`, isso impede de continuamos na instalação.
 
-**13ª** 
+![semNET_IDNA2](https://github.com/willians3pk/Atividade-AV1/blob/main/imagens/roundcube/semNet_IDNA2.png?raw=true)
+
+**14ª** Clique no Link que ele está sugerindo, para instalar o `NET_IDNA2`, digite no terminal o seguinte comando para começa a instalação,
+`pear install NET_IDAN2` 
 
 
